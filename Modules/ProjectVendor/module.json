@@ -1,0 +1,11 @@
+{
+    "name": "ProjectVendor",
+    "alias": "project-vendor",
+    "description": "Module untuk Transaction Vendor (BAST/BAPP)",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\ProjectVendor\\Providers\\ProjectVendorServiceProvider"
+    ],
+    "files": []
+}

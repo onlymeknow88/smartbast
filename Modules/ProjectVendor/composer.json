@@ -1,0 +1,30 @@
+{
+    "name": "nwidart/projectvendor",
+    "description": "",
+    "authors": [
+        {
+            "name": "Nicolas Widart",
+            "email": "demo.user2@example.com"
+        }
+    ],
+    "extra": {
+        "laravel": {
+            "providers": [],
+            "aliases": {
+
+            }
+        }
+    },
+    "autoload": {
+        "psr-4": {
+            "Modules\\ProjectVendor\\": "app/",
+            "Modules\\ProjectVendor\\Database\\Factories\\": "database/factories/",
+            "Modules\\ProjectVendor\\Database\\Seeders\\": "database/seeders/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Modules\\ProjectVendor\\Tests\\": "tests/"
+        }
+    }
+}
